@@ -5,6 +5,32 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.30.0](https://github.com/mrwogu/promptscript/compare/v1.29.1...v1.30.0) (2026-12-23)
+
+
+### Features
+
+* **cli:** add prs diff --check, PS045 upgrade note, safer lock break ([#826](https://github.com/mrwogu/promptscript/issues/826)) ([5afc9ce](https://github.com/mrwogu/promptscript/commit/5afc9ce03ffd2df48de96f20dcea499d2729ffa8))
+* **formatters:** add user-prompt-submit hook event ([#825](https://github.com/mrwogu/promptscript/issues/825)) ([9acba7b](https://github.com/mrwogu/promptscript/commit/9acba7bcd66775e9f7a62cdb618cc68373b3f7cd))
+* **playground:** show output by owner, explain replaced files ([#832](https://github.com/mrwogu/promptscript/issues/832)) ([7b04073](https://github.com/mrwogu/promptscript/commit/7b04073421432ee7a0847a79be1d9da072657e5d))
+* **validator:** warn on sampling params the model rejects ([#821](https://github.com/mrwogu/promptscript/issues/821)) ([3e72dce](https://github.com/mrwogu/promptscript/commit/3e72dce11ed120edf16f42b006bf2f21dea078b3)), refs [#582](https://github.com/mrwogu/promptscript/issues/582)
+
+
+### Bug Fixes
+
+* **cli:** check only the executable bit and share the ownership rule ([#887](https://github.com/mrwogu/promptscript/issues/887)) ([94735fd](https://github.com/mrwogu/promptscript/commit/94735fd09114323adcacc2bfbe6422cb59f7c395))
+* **cli:** check the generation marker in compile and diff ([#876](https://github.com/mrwogu/promptscript/issues/876)) ([07d805d](https://github.com/mrwogu/promptscript/commit/07d805ddbef9cf3630c33173dd605d7aa309a6ac))
+* **cli:** parse config before env values, no local paths in headers ([#823](https://github.com/mrwogu/promptscript/issues/823)) ([d307ba2](https://github.com/mrwogu/promptscript/commit/d307ba2261815ef9bc12c40ef4d68045db2b9c7e))
+* **importer:** do not copy files that are referenced with [@path](https://github.com/path) ([#899](https://github.com/mrwogu/promptscript/issues/899)) ([04da259](https://github.com/mrwogu/promptscript/commit/04da259eeb5400dbdf35291d0987b155af73b034))
+* **importer:** write canonical blocks and keep imported text ([#885](https://github.com/mrwogu/promptscript/issues/885)) ([b995608](https://github.com/mrwogu/promptscript/commit/b9956081b47f504318d5b2a08a92c11864f5416d))
+* **parser:** keep comments inside [@meta](https://github.com/meta) in place ([#831](https://github.com/mrwogu/promptscript/issues/831)) ([62c3293](https://github.com/mrwogu/promptscript/commit/62c3293ab83ac8087cfff04cb98664560d68146e))
+* **resolver:** git lookup on Windows, user env and file:// vendoring ([#822](https://github.com/mrwogu/promptscript/issues/822)) ([e02db1c](https://github.com/mrwogu/promptscript/commit/e02db1cf14ab652af69872e1c8ab213650d9b167))
+* **resolver:** keep registry credentials on their own host ([#856](https://github.com/mrwogu/promptscript/issues/856)) ([400cdc6](https://github.com/mrwogu/promptscript/commit/400cdc6e6b82798c73caf389bb916d01a5c99f8f))
+* **server:** check the Host header, warn on open bind ([#830](https://github.com/mrwogu/promptscript/issues/830)) ([854a524](https://github.com/mrwogu/promptscript/commit/854a524dd09dd54684527ce8fcb23f30b05e9c72))
+* **validator:** close the PS005 and PS014 injection holes from [#602](https://github.com/mrwogu/promptscript/issues/602) ([#793](https://github.com/mrwogu/promptscript/issues/793)) ([b56c29a](https://github.com/mrwogu/promptscript/commit/b56c29af94958b21600617d48950c85fe64365c3))
+* **validator:** report a match after "forget to always" ([#893](https://github.com/mrwogu/promptscript/issues/893)) ([40a20f6](https://github.com/mrwogu/promptscript/commit/40a20f6a9a29e2dbfca12c8a71cc51a1ce81cb96))
+* **validator:** scan dash items and report real lines of text hits ([#829](https://github.com/mrwogu/promptscript/issues/829)) ([33e0d7c](https://github.com/mrwogu/promptscript/commit/33e0d7c724b053b8b3058ab91b976710c6088cf9))
+
 ## [1.29.1](https://github.com/mrwogu/promptscript/compare/v1.29.0...v1.29.1) (2026-11-04)
 
 
